@@ -3,7 +3,7 @@ export default {
     output: {
       mode: 'tags-split',
       target: 'src/lib/spotify/api',
-      schemas: 'src/lib/spotify/model',
+      schemas: 'src/lib/spotify/api/model',
       // Fonctions fetch simples : on les branche nous-mêmes dans useQuery (@tanstack/react-query)
       client: 'fetch',
       mock: false,
